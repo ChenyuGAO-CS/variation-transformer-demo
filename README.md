@@ -1,2 +1,2 @@
-# melex
-Demo page for MelEx.
+# variation-transformer-demo
+Demo page for Variation Transformer.
